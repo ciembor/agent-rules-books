@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added a new `Design Patterns` rule set based on the book by Gamma, Helm, Johnson, and Vlissides.
+- Added full, `mini`, and `nano` releases and a `SKILL.md` entrypoint for `design-patterns`, plus workbench traceability and a canonical workbench `full.md` symlink.
+- Added 14 compatibility comparisons and extended the compatibility matrix to 15 rule sets.
+
 ## v0.6 - 2026-09-09
 
 - Added standard `SKILL.md` entrypoints for every book rule set.

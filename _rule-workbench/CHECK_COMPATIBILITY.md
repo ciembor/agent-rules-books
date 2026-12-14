@@ -127,6 +127,9 @@ Do not score these as `✅` without explicitly examining the named tension.
 
 - `a-philosophy-of-software-design` vs `clean-code`: method length, comment philosophy, deep modules versus small-function pressure.
 - `a-philosophy-of-software-design` vs `refactoring`: design-upfront/deep-module pressure versus small-step behavior-preserving transformation.
+- `a-philosophy-of-software-design` vs `design-patterns`: deep modules versus many small collaborating objects.
+- `design-patterns` vs `refactoring`: patterns for a known requirement versus structure that emerges from small steps.
+- `design-patterns` vs `refactoring-guru`: pattern selection versus smallest smell treatment first.
 - `clean-architecture` vs `domain-driven-design`: architectural boundaries and dependency direction versus model-first domain boundaries.
 - `clean-architecture` vs `implementing-domain-driven-design`: ports/use cases/adapters versus tactical DDD implementation stack.
 - `clean-architecture` vs `patterns-of-enterprise-application-architecture`: architectural policy boundaries versus enterprise application pattern choices.
@@ -163,6 +166,7 @@ Use these slugs exactly:
 - `clean-architecture`
 - `clean-code`
 - `code-complete`
+- `design-patterns`
 - `designing-data-intensive-applications`
 - `domain-driven-design`
 - `domain-driven-design-distilled`
@@ -174,7 +178,7 @@ Use these slugs exactly:
 - `the-pragmatic-programmer`
 - `working-effectively-with-legacy-code`
 
-There are 14 books and 91 unordered pairs.
+There are 15 books and 105 unordered pairs.
 
 ## Canonical Pair Paths
 
@@ -210,7 +214,7 @@ _rule-workbench/compatibility-pair-workqueue.md
 
 This file is an execution aid for the agent, not a release artifact.
 
-The work queue must contain all 91 canonical pair paths as checkboxes:
+The work queue must contain all 105 canonical pair paths as checkboxes:
 
 ```markdown
 # Compatibility Pair Work Queue
@@ -222,7 +226,7 @@ The work queue must contain all 91 canonical pair paths as checkboxes:
 
 Agent rules for the work queue:
 
-- Generate the complete 91-item checkbox list before starting pair analysis.
+- Generate the complete 105-item checkbox list before starting pair analysis.
 - Work from the first unchecked item unless the user explicitly directs a different pair.
 - Analyze only one pair at a time. Do not work on multiple comparisons in parallel.
 - Do not start the next pair until the current pair file is written, cited, scored, linked from `docs/COMPATIBILITY.md`, and checked against this instruction file.
@@ -542,7 +546,7 @@ For known high-risk pairs, external context is required before a reviewed verdic
 
 Matrix requirements:
 
-- Include all 14 books as rows and columns.
+- Include all 15 books as rows and columns.
 - Diagonal cells are `N/A`.
 - Every non-diagonal cell links to a detailed comparison file.
 - Link targets must use canonical alphabetical pair paths.
@@ -571,9 +575,9 @@ A pair comparison is not acceptable unless it:
 
 The complete compatibility set is not acceptable unless:
 
-- `docs/COMPATIBILITY.md` has a complete 14x14 matrix
-- there are exactly 91 canonical comparison files
-- the temporary work queue has 91 checked items before it is deleted
+- `docs/COMPATIBILITY.md` has a complete 15x15 matrix
+- there are exactly 105 canonical comparison files
+- the temporary work queue has 105 checked items before it is deleted
 - every non-diagonal matrix cell links to an existing file
 - every detailed file links back implicitly through the canonical path
 - every detailed file has `mini` source evidence from both books
@@ -596,7 +600,7 @@ Stop and report incomplete work instead of guessing when:
 - more than one pair is being analyzed at once
 - repeated boilerplate appears in pair-specific analysis
 - final matrix status is claimed elsewhere while any pair file is not `Status: reviewed`
-- the number of comparison files is not 91 when the complete set is claimed complete
+- the number of comparison files is not 105 when the complete set is claimed complete
 
 ## Suggested Verification Commands
 

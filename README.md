@@ -81,6 +81,7 @@ Metrics:
 | [Clean Architecture](clean-architecture/) | [full](clean-architecture/clean-architecture.md) | 515 | 289 | 17782 B | [mini](clean-architecture/clean-architecture.mini.md) | 49 | 31 | 5486 B | [nano](clean-architecture/clean-architecture.nano.md) | 36 | 18 | 2254 B |
 | [Clean Code](clean-code/) | [full](clean-code/clean-code.md) | 297 | 220 | 13851 B | [mini](clean-code/clean-code.mini.md) | 47 | 29 | 3804 B | [nano](clean-code/clean-code.nano.md) | 32 | 14 | 1235 B |
 | [Code Complete](code-complete/) | [full](code-complete/code-complete.md) | 354 | 180 | 12407 B | [mini](code-complete/code-complete.mini.md) | 56 | 38 | 6717 B | [nano](code-complete/code-complete.nano.md) | 41 | 23 | 2544 B |
+| [Design Patterns](design-patterns/) | [full](design-patterns/design-patterns.md) | 454 | 212 | 19080 B | [mini](design-patterns/design-patterns.mini.md) | 49 | 31 | 4672 B | [nano](design-patterns/design-patterns.nano.md) | 33 | 15 | 1475 B |
 | [Designing Data-Intensive Applications](designing-data-intensive-applications/) | [full](designing-data-intensive-applications/designing-data-intensive-applications.md) | 393 | 205 | 16084 B | [mini](designing-data-intensive-applications/designing-data-intensive-applications.mini.md) | 55 | 37 | 6949 B | [nano](designing-data-intensive-applications/designing-data-intensive-applications.nano.md) | 34 | 16 | 2575 B |
 | [Domain-Driven Design](domain-driven-design/) | [full](domain-driven-design/domain-driven-design.md) | 979 | 523 | 42424 B | [mini](domain-driven-design/domain-driven-design.mini.md) | 48 | 30 | 5683 B | [nano](domain-driven-design/domain-driven-design.nano.md) | 39 | 21 | 2266 B |
 | [Domain-Driven Design Distilled](domain-driven-design-distilled/) | [full](domain-driven-design-distilled/domain-driven-design-distilled.md) | 317 | 158 | 11351 B | [mini](domain-driven-design-distilled/domain-driven-design-distilled.mini.md) | 56 | 38 | 6438 B | [nano](domain-driven-design-distilled/domain-driven-design-distilled.nano.md) | 41 | 23 | 2535 B |
@@ -117,6 +118,12 @@ The book focuses on readability, naming, small functions, responsibilities, test
 Author: [Steve McConnell](https://www.construx.com/about-us/our-experts/steve-mcconnell/)
 
 The book covers a broad range of software construction practices: routine design, variables, classes, control flow, defensive programming, coding standards, and testing. This rule set helps agents make disciplined implementation decisions.
+
+### [Design Patterns](https://www.goodreads.com/book/show/85009.Design_Patterns)
+
+Authors: Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides
+
+The book catalogues 23 object-oriented patterns and the principles behind them: programming to interfaces, favoring composition over inheritance, and encapsulating what varies. This rule set helps an agent choose a pattern by intent and consequences, and reject patterns whose flexibility is not needed.
 
 ### [Designing Data-Intensive Applications](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications)
 
